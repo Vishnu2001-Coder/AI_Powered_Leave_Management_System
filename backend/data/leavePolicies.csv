@@ -1,0 +1,4 @@
+policyName,leaveTypeName,description,maxConsecutiveDays,requiresDocument,isActive
+Casual Leave Policy,Casual Leave,Employees can apply for casual leave for personal reasons,3,false,true
+Sick Leave Policy,Sick Leave,Medical documentation is required for sick leave exceeding 2 consecutive days,10,false,true
+Earned Leave Policy,Earned Leave,Employees can apply for earned leave for planned vacations,15,false,true

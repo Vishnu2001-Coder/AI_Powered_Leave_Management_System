@@ -1,0 +1,8 @@
+employeeId,name,email,phone,password,role,department,managerEmployeeId,isActive
+EMP001,Rajesh Kumar,,9876543210,Rajesh@123,MANAGER,IT,None,true
+EMP002,Arun Kumar,arun@gmail.com,9876543211,Arun@123,EMPLOYEE,IT,EMP001,true
+EMP003,Vijay Kumar,vijay@gmail.com,9876543212,Vijay@123,EMPLOYEE,IT,EMP001,true
+EMP004,Priya Sharma,priya@gmail.com,9876543213,Priya@123,MANAGER,HR,None,true
+EMP005,Divya Priya,divya@gmail.com,9876543214,Divya@123,EMPLOYEE,HR,EMP004,true
+EMP006,Suresh Kumar,suresh@gmail.com,9876543215,Suresh@123,EMPLOYEE,HR,EMP004,true
+EMP007,Karthik Raj,karthik@gmail.com,9876543216,Karthik@123,ADMIN,ADMIN,None,true

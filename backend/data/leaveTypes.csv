@@ -1,0 +1,4 @@
+name,annualAllowance,description,isActive
+Casual Leave,12,Leave for personal reasons and emergencies,true
+Sick Leave,12,Leave for illness and medical reasons,true
+Earned Leave,15,Leave for planned vacations,true

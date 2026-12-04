@@ -1,0 +1,115 @@
+.manager-home { min-height: 100vh; background: radial-gradient(circle at 15% 10%, rgba(20,184,166,.09), transparent 28%), radial-gradient(circle at 85% 15%, rgba(99,102,241,.16), transparent 32%), #09111f; color: #f1f5f9; }
+.manager-home-header { height: 76px; display: flex; align-items: center; justify-content: space-between; padding: 0 48px; border-bottom: 1px solid rgba(148,163,184,.14); background: rgba(9,17,31,.92); }
+.manager-home-brand, .manager-sidebar-brand { display: flex; align-items: center; gap: 10px; }
+.manager-brand-mark { width: 42px; height: 42px; display: grid; place-items: center; border-radius: 11px; background: linear-gradient(135deg,#6366f1,#14b8a6); color: white; font-size: 13px; font-weight: 900; }
+.manager-home-profile { display: flex; align-items: center; gap: 14px; }
+.manager-home-profile div { display: flex; flex-direction: column; text-align: right; }
+.manager-home-profile small { color: #94a3b8; }
+.manager-home-profile button { border: 1px solid rgba(148,163,184,.18); background: #111d31; color: #e2e8f0; border-radius: 8px; padding: 9px 12px; }
+.manager-home-content { max-width: 1120px; margin: 0 auto; padding: 82px 32px; }
+.manager-home-heading p { color: #5eead4; letter-spacing: .14em; font-size: 12px; font-weight: 800; margin: 0 0 10px; }
+.manager-home-heading h1 { font-size: 44px; margin: 0 0 8px; }
+.manager-home-heading span { color: #94a3b8; }
+.manager-choice-grid { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 22px; margin-top: 36px; }
+.manager-choice-card { min-height: 240px; position: relative; display: grid; grid-template-columns: 64px 1fr 30px; align-items: start; gap: 18px; text-align: left; border: 1px solid rgba(148,163,184,.16); border-radius: 18px; background: linear-gradient(145deg,rgba(22,36,58,.96),rgba(15,26,45,.96)); color: #f1f5f9; padding: 28px; transition: .2s ease; }
+.manager-choice-card:hover { transform: translateY(-4px); border-color: rgba(129,140,248,.55); box-shadow: 0 22px 50px rgba(2,6,23,.38); }
+.manager-choice-icon { width: 64px; height: 64px; display: grid; place-items: center; border-radius: 16px; font-size: 22px; font-weight: 900; }
+.manager-choice-icon-personal { background: rgba(20,184,166,.16); color: #5eead4; }
+.manager-choice-icon-team { background: rgba(99,102,241,.18); color: #c7d2fe; }
+.manager-choice-card p { margin: 5px 0 9px; color: #818cf8; font-size: 11px; letter-spacing: .12em; font-weight: 900; }
+.manager-choice-card h2 { margin: 0 0 12px; font-size: 24px; }
+.manager-choice-card span { color: #a5b4c9; line-height: 1.55; }
+.manager-choice-arrow { align-self: end; font-size: 24px; color: #818cf8; }
+
+.manager-shell { min-height: 100vh; display: flex; background: #09111f; color: #f1f5f9; }
+.manager-sidebar { position: fixed; inset: 0 auto 0 0; width: 260px; display: flex; flex-direction: column; padding: 22px 16px; background: linear-gradient(180deg,#111e33,#0d1728); border-right: 1px solid rgba(148,163,184,.12); z-index: 30; }
+.manager-sidebar-brand { padding: 4px 8px 26px; }
+.manager-sidebar-brand div { display: flex; flex-direction: column; }
+.manager-sidebar-brand small { color: #64748b; margin-top: 2px; }
+.manager-sidebar-nav { display: flex; flex-direction: column; gap: 5px; }
+.manager-sidebar-nav a { padding: 11px 12px; border-radius: 8px; color: #b8c4d6; font-size: 14px; border-left: 2px solid transparent; }
+.manager-sidebar-nav a:hover { background: rgba(99,102,241,.08); color: #f1f5f9; }
+.manager-sidebar-nav a.active { background: linear-gradient(90deg,rgba(99,102,241,.20),rgba(20,184,166,.05)); color: #c7d2fe; border-left-color: #818cf8; }
+.manager-sidebar-actions { margin-top: auto; display: flex; flex-direction: column; gap: 8px; }
+.manager-sidebar-actions button { border: 1px solid rgba(148,163,184,.14); background: rgba(15,26,45,.8); color: #dbe4f0; border-radius: 8px; padding: 10px 12px; text-align: left; }
+.manager-sidebar-actions button:last-child { color: #5eead4; }
+.manager-sidebar-overlay { display: none; }
+.manager-main { width: calc(100% - 260px); margin-left: 260px; min-height: 100vh; background: radial-gradient(circle at 90% 0%,rgba(99,102,241,.07),transparent 24%),#09111f; }
+.manager-topbar { height: 72px; display: flex; align-items: center; justify-content: space-between; position: sticky; top: 0; z-index: 20; padding: 0 30px; border-bottom: 1px solid rgba(148,163,184,.12); background: rgba(13,23,40,.94); backdrop-filter: blur(12px); }
+.manager-menu-button { display: none; border: 0; background: transparent; color: #cbd5e1; }
+.manager-context { display: flex; flex-direction: column; }
+.manager-context span { color: #818cf8; font-size: 10px; letter-spacing: .12em; font-weight: 900; }
+.manager-profile { display: flex; align-items: center; gap: 9px; }
+.manager-profile > div:nth-child(2) { display: flex; flex-direction: column; }
+.manager-profile small { color: #94a3b8; }
+.manager-profile button { border: 1px solid rgba(148,163,184,.14); background: #111d31; color: #dbe4f0; border-radius: 8px; padding: 8px 10px; }
+.manager-avatar { width: 38px; height: 38px; display: grid; place-items: center; border-radius: 50%; background: linear-gradient(135deg,#6366f1,#4338ca); }
+.manager-content { padding: 32px 34px 54px; }
+
+.manager-page-heading { display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 24px; }
+.manager-page-heading p { color: #818cf8; letter-spacing: .12em; font-size: 11px; font-weight: 900; margin: 0 0 6px; }
+.manager-page-heading h1 { margin: 0 0 7px; font-size: 32px; }
+.manager-page-heading span { color: #94a3b8; }
+.manager-page-heading button { border: 0; border-radius: 8px; background: linear-gradient(135deg,#6366f1,#4f46e5); color: white; font-weight: 800; padding: 11px 15px; }
+.manager-stat-grid { display: grid; grid-template-columns: repeat(5,minmax(0,1fr)); gap: 14px; margin-bottom: 20px; }
+.manager-stat-grid article { min-height: 130px; display: flex; flex-direction: column; justify-content: space-between; border: 1px solid rgba(148,163,184,.14); border-radius: 12px; background: #16243a; padding: 18px; }
+.manager-stat-grid article span { color: #94a3b8; font-size: 13px; }
+.manager-stat-grid article strong { font-size: 32px; }
+.manager-stat-grid article small { color: #94a3b8; }
+.manager-stat-warning { border-left: 3px solid #f59e0b !important; }
+.manager-stat-success { border-left: 3px solid #14b8a6 !important; }
+.manager-stat-danger { border-left: 3px solid #f87171 !important; }
+.manager-dashboard-grid { display: grid; grid-template-columns: minmax(0,1.5fr) minmax(280px,.5fr); gap: 18px; }
+.manager-panel { border: 1px solid rgba(148,163,184,.14); border-radius: 12px; background: #16243a; padding: 20px; }
+.manager-panel-heading p { color: #818cf8; letter-spacing: .12em; font-size: 10px; font-weight: 900; margin: 0 0 5px; }
+.manager-panel-heading h2 { margin: 0 0 16px; }
+.manager-table-wrap { overflow-x: auto; }
+.manager-table-wrap table { width: 100%; border-collapse: collapse; }
+.manager-table-wrap th, .manager-table-wrap td { padding: 12px 10px; text-align: left; border-top: 1px solid rgba(148,163,184,.10); }
+.manager-table-wrap th { color: #94a3b8; font-size: 11px; text-transform: uppercase; }
+.manager-table-wrap td { font-size: 13px; }
+.manager-table-wrap td small { display: block; color: #94a3b8; margin-top: 3px; }
+.manager-status { display: inline-flex; border-radius: 999px; padding: 5px 8px; font-size: 10px; font-weight: 900; }
+.manager-status-pending { background: rgba(245,158,11,.16); color: #fcd34d; }
+.manager-status-approved { background: rgba(20,184,166,.16); color: #5eead4; }
+.manager-status-rejected { background: rgba(248,113,113,.16); color: #fca5a5; }
+.manager-status-cancelled { background: rgba(148,163,184,.16); color: #cbd5e1; }
+.manager-attention-list { display: flex; flex-direction: column; }
+.manager-attention-list button { display: flex; justify-content: space-between; align-items: center; border: 0; border-top: 1px solid rgba(148,163,184,.10); background: transparent; color: #f1f5f9; padding: 13px 0; text-align: left; }
+.manager-attention-list button:first-child { border-top: 0; }
+.manager-attention-list button div { display: flex; flex-direction: column; }
+.manager-attention-list button small { color: #94a3b8; margin-top: 4px; }
+.manager-attention-list button span { color: #c7d2fe; font-weight: 800; }
+.manager-empty-text { color: #94a3b8; }
+
+.manager-shell .text-button { color: #c7d2fe; min-width: 70px; }
+.manager-shell .text-button.danger { color: #fca5a5; }
+.manager-shell .button.primary { background: linear-gradient(135deg,#6366f1,#4f46e5); color: white; }
+.manager-shell .button.secondary { background: #263650; color: #f1f5f9; border: 1px solid rgba(148,163,184,.18); }
+.manager-shell .button.danger { background: #dc2626; color: white; }
+.manager-shell .modal, .manager-shell .form-card, .manager-shell .ai-result { background: #16243a; color: #f1f5f9; }
+.manager-shell .modal label, .manager-shell .form-card label { color: #e2e8f0; }
+.manager-shell .modal textarea, .manager-shell .modal input, .manager-shell .form-card input { background: #0f1a2d; color: #f1f5f9; border-color: rgba(148,163,184,.18); }
+
+@media (max-width:1100px) { .manager-stat-grid { grid-template-columns: repeat(3,minmax(0,1fr)); } .manager-dashboard-grid { grid-template-columns: 1fr; } }
+@media (max-width:760px) {
+  .manager-home-header { height: 64px; padding: 0 16px; }
+  .manager-home-profile div { display: none; }
+  .manager-home-content { padding: 48px 16px; }
+  .manager-home-heading h1 { font-size: 32px; }
+  .manager-choice-grid { grid-template-columns: 1fr; }
+  .manager-choice-card { min-height: 210px; grid-template-columns: 52px 1fr 24px; padding: 20px; }
+  .manager-choice-icon { width: 52px; height: 52px; }
+  .manager-sidebar { transform: translateX(-100%); transition: .2s ease; }
+  .manager-sidebar.open { transform: translateX(0); }
+  .manager-sidebar-overlay { display:block; position:fixed; inset:0; border:0; background:rgba(2,6,23,.68); z-index:25; }
+  .manager-main { width:100%; margin-left:0; }
+  .manager-menu-button { display:block; }
+  .manager-topbar { padding:0 16px; }
+  .manager-context { display:none; }
+  .manager-profile > div:nth-child(2) { display:none; }
+  .manager-content { padding:22px 16px 44px; }
+  .manager-page-heading { flex-direction:column; gap:14px; }
+  .manager-page-heading h1 { font-size:26px; }
+  .manager-stat-grid { grid-template-columns:1fr 1fr; }
+}
